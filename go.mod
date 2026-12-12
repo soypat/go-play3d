@@ -11,14 +11,4 @@ require (
 	gonum.org/v1/gonum v0.11.0
 )
 
-require (
-	github.com/chewxy/math32 v1.10.1 // indirect
-	github.com/fsnotify/fsnotify v1.5.4 // indirect
-	github.com/klauspost/compress v1.10.3 // indirect
-	golang.org/x/crypto v0.0.0-20220507011949-2cf3adece122 // indirect
-	golang.org/x/sys v0.0.0-20220412211240-33da011f77ad // indirect
-	golang.org/x/time v0.0.0-20191024005414-555d28b269f0 // indirect
-	nhooyr.io/websocket v1.8.7 // indirect
-)
-
-replace github.com/soypat/sdf => ../sdf
+require github.com/chewxy/math32 v1.10.1 // indirect
